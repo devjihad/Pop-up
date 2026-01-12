@@ -1,0 +1,41 @@
+body{
+    height: 100vh;
+    width: 100%;
+    /* top:0;
+    left: 0;
+    transform: translate(-50% ,-50%); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    overflow-x: hidden;
+
+}
+.button{
+    font-size: 20px;
+    padding: 10px 15px;
+    background-color: #000;
+    color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+.popup{
+    background-color: white;
+    padding: 30px 50px;
+    text-align: center;
+    border-radius: 10px;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.1);
+    position: absolute;
+    visibility: hidden;
+    transition: transform 0.4s ,top 0.4s;
+}
+.popupShow{
+     top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) ;
+    visibility: visible;
+    transition: transform 0.4s ,top 0.4s;
+}
